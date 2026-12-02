@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    Big Wolf Solutions | Secure Document Upload page (/upload)
+    One link Big Wolf can send to anyone (referral partners, data licensing,
+    merchant services, any product) to upload documents. No SSNs.
+    GHL form: Secure Document Upload (eSKbyySrP3qFGisLUSKb). Files land in the
+    private "Secure Document Upload" contact field (Private files: only signed-in
+    GHL users can open them).
+    Not in the menu; noindex so it stays out of search.
+    Code Author: Murv Berry, Happy Path Marketing · happypathmarketing.com
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="https://assets.cdn.filesafe.space/1ZMpwJ9nYwk9qTFScUtS/media/69cec39bfe4f1c0b67c6dd8c.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/murv-source/bws-site-assets@main/css/styles.css">
+</head>
+<body>
+<div id="bws-home-root">
+
+<!-- ══ NAV ════════════════════════════════════════════════ -->
+  <div id="bws-header"></div>
+
+  <!-- ══ UPLOAD FORM ═══════════════════════════════════════════
+       The form carries its own header (ghl-forms/upload-form-header.html),
+       so the page adds no second heading. -->
+  <section class="band" id="upload" style="padding-top:2.5rem">
+    <div class="container">
+      <div class="form-card" style="max-width:760px">
+        <iframe src="https://links.bigwolfsolutions.net/widget/form/eSKbyySrP3qFGisLUSKb"
+          style="width:100%;height:1500px;border:none;border-radius:12px;display:block;background:#fff"
+          id="inline-eSKbyySrP3qFGisLUSKb" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow"
+          data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value=""
+          data-deactivation-type="neverDeactivate" data-deactivation-value=""
+          data-form-name="Secure Document Upload" data-height="1500"
+          data-layout-iframe-id="inline-eSKbyySrP3qFGisLUSKb" data-form-id="eSKbyySrP3qFGisLUSKb"
+          title="Secure document upload form"></iframe>
+        <script src="https://links.bigwolfsolutions.net/js/form_embed.js"></script>
+      </div>
+      <p class="lead" style="text-align:center;margin:1.5rem auto 0;font-size:.95rem;max-width:60ch">
+        Questions about what to send? Call <a href="tel:8444430482">(844) 443-0482</a>.
+      </p>
+    </div>
+  </section>
+
+<!-- ════ FOOTER ════ -->
+<div id="bws-footer"></div>
+
+</div>
+
+<script>
+(function () {
+  var BASE = 'https://cdn.jsdelivr.net/gh/murv-source/bws-site-assets@main/partials/';
+  function runScripts(host){host.querySelectorAll('script').forEach(function(old){var s=document.createElement('script');for(var i=0;i<old.attributes.length;i++)s.setAttribute(old.attributes[i].name,old.attributes[i].value);s.textContent=old.textContent;old.parentNode.replaceChild(s,old);});}
+  function inject(id,file){var host=document.getElementById(id);if(!host)return Promise.resolve();return fetch(BASE+file,{cache:'no-cache'}).then(function(r){return r.text();}).then(function(html){host.innerHTML=html;runScripts(host);});}
+  inject('bws-header','header.html').then(function(){return inject('bws-footer','footer.html');});
+})();
+</script>
+</body>
+</html>
