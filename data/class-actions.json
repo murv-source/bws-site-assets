@@ -1139,14 +1139,14 @@
     {
       "name": "Apple Pay (Merchant Fees)",
       "slug": "apple-pay-merchant-fees",
-      "industry": "payments",
+      "industry": "finance",
       "region": "US",
-      "class_type": "Merchants",
+      "class_type": "Card issuers (banks and credit unions)",
       "deadline": null,
       "status_override": null,
       "page": null,
       "needs_review": false,
-      "planned_page": "apple-pay-merchant-fee-settlement",
+      "planned_page": null,
       "audience": "business"
     },
     {
@@ -1591,9 +1591,9 @@
       "deadline": "2026-12-21",
       "status_override": null,
       "page": null,
-      "needs_review": true,
-      "planned_page": "smartphone-ai-settlement",
-      "audience": "business"
+      "needs_review": false,
+      "planned_page": null,
+      "audience": "consumer"
     },
     {
       "name": "SSA Bond Canada",
