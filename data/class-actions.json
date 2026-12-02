@@ -1,7 +1,7 @@
 {
   "_readme": "Source: frsco.com/class-actions. Status is computed by scripts/build_class_actions.py from deadline unless status_override is set ('open','closed','confirm'). 'page' = live page slug once published; 'planned_page' = slug reserved for a case page.",
   "source_url": "https://www.frsco.com/class-actions/",
-  "last_synced": "2026-11-11",
+  "last_synced": "2026-12-01",
   "industries": {
     "payments": "Merchants and card payments",
     "food": "Food, agriculture and restaurants",
@@ -614,6 +614,18 @@
       "status_override": null,
       "page": null,
       "needs_review": false,
+      "audience": "business"
+    },
+    {
+      "name": "Energizer Battery Products Indirect",
+      "slug": "energizer-battery-products-indirect",
+      "industry": "consumer",
+      "region": "US",
+      "class_type": "Indirect purchasers (for own use)",
+      "deadline": null,
+      "status_override": null,
+      "page": null,
+      "needs_review": true,
       "audience": "business"
     },
     {
