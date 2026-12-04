@@ -373,3 +373,7 @@ body.tpl-home .bc-copy { padding: 1.5rem 1.7rem 1.7rem; flex: 1; }
    The big headline is a div styled exactly like the old H1. */
 h1.hero-pill { line-height: 1.6; letter-spacing: -0.011em; }
 .schedule-title { font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 700; color: var(--ink); line-height: 1.1; letter-spacing: -0.03em; text-align: center; margin: 0 auto 0.75rem; }
+
+/* Class action case pages: center the hero answer and give "Last updated" room above the buttons */
+.subhero .ca-answer { margin-left:auto; margin-right:auto; }
+.subhero .ca-updated { margin:1.1rem 0 1.8rem; }
