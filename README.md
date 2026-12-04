@@ -82,6 +82,7 @@ These files carry their own JSON-LD schema (FAQPage + ItemList on the hub; Artic
 - `data/class-actions.json`: every FRS case. Fields: `name`, `slug`, `industry` (key from `industries`), `region` (US/Canada/Australia), `audience` (business/consumer), `class_type` (shown as "Who can claim"), `deadline` (YYYY-MM-DD or null), `status_override` (null, `open`, `confirm` or `closed`), `page` (live case page slug), `planned_page` (slug reserved for a future case page), `needs_review`, plus `last_synced`.
 - `data/class-action-pages/<slug>.json`: the copy for one case page (h1, answer-first summary, key facts, sections, FAQs, sources). Write it in our own words; never copy FRS or news text.
 - `class-actions/_template.html`: case page layout.
+- Optional page fields: `facts` (custom key facts as `[label, value]` pairs; `"{status}"` fills in the status line), `text` (overrides for `hero_cta`, `faq_heading`, `cta_eyebrow`, `cta_heading`, `disclaimer`), `also_cases` (extra case names the page covers, so their hub rows link to it), and `draft: true` (the page file is built but nothing links to it; remove the flag when the GHL page is published).
 - `scripts/build_class_actions.py`: builds the hub table, filter options, count and schema, and every case page.
 
 **Status rules** (unless `status_override` is set): deadline today or later = `open`; no deadline listed = `confirm` (shown as "Ask us"); deadline passed = `closed` (hidden from the hub). The hub shows only US cases with a business audience. A case with its own page is never deleted: when it closes, the page shows Closed and stays live.
@@ -93,7 +94,9 @@ These files carry their own JSON-LD schema (FAQPage + ItemList on the hub; Artic
 4. Commit on a branch for review.
 5. After merging: paste the changed files into GHL. For a new case page, create the GHL page with the same slug, fill its SEO title/description/canonical, add a row to the table above, add it to the sitemap and `llms.txt`.
 
-Planned first-wave case pages (see `planned_page` in the data): Apple Pay merchant fees, Google and Facebook advertising, FedEx and UPS tariffs, Smartphone AI, Construction Equipment Rental, Multiplan, Invisalign. RealPage was dropped: its class is renters, not businesses.
+Draft: `/fedex-ups-tariff-refunds` (`class-actions/fedex-ups-tariff-refunds.html`), an IEEPA tariff refund guide covering the FedEx and UPS tariff cases. Waiting on Nick to confirm the Tariff Recovery offer and CTA. Proposed SEO title: FedEx & UPS Tariff Refunds for Businesses | Big Wolf. Proposed description: Paid IEEPA tariffs on imports? See how FedEx, UPS and U.S. Customs are refunding businesses, which refund path fits your shipments, and get a free review.
+
+Planned first-wave case pages (see `planned_page` in the data): Google and Facebook advertising, Construction Equipment Rental, Multiplan, Invisalign. Dropped: RealPage (class is renters), Apple Pay (class is card issuers, and the case hasn't settled), Smartphone AI (consumer class).
 
 ### Policies (GHL website "Policies-Disclosures")
 

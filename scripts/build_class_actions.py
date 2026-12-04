@@ -77,7 +77,23 @@ for c in cases:
 
 page_files = sorted((ROOT / "data/class-action-pages").glob("*.json"))
 pages = [json.loads(p.read_text()) for p in page_files]
-page_by_case = {p["case_name"]: p for p in pages}
+# Draft pages ("draft": true) are built but not linked from the hub or other pages until published.
+page_by_case = {}
+for p in pages:
+    if p.get("draft"):
+        continue
+    for name in [p["case_name"]] + p.get("also_cases", []):
+        page_by_case[name] = p
+
+DEFAULT_TEXT = {
+    "hero_cta": "Check if my business qualifies",
+    "faq_heading": "About this settlement.",
+    "cta_eyebrow": "Free eligibility check",
+    "cta_heading": "See if your business can claim. No recovery, no fee.",
+    "disclaimer": ("Big Wolf Solutions is not a law firm and does not provide legal advice. This page is a summary "
+                   "for general reference and may change; the official settlement website and court notices control. "
+                   "You may file a claim directly with the claims administrator at no cost."),
+}
 
 # ── HUB ────────────────────────────────────────────────────────────────
 hub_path = ROOT / f"{HUB_SLUG}.html"
@@ -133,8 +149,11 @@ for p in pages:
         status_line = "Closed. The claim deadline has passed"
     else:
         status_line = p.get("status_text", "Filing deadline not yet announced")
-    facts = [("Who can claim", p["who"]), ("Covered period", p["period"]), ("Settlement fund", p["fund"]),
-             ("Status", status_line), ("Companies sued", p["defendants"])]
+    if p.get("facts"):  # custom key facts for pages that aren't a standard settlement
+        facts = [(k, status_line if v == "{status}" else v) for k, v in p["facts"]]
+    else:
+        facts = [("Who can claim", p["who"]), ("Covered period", p["period"]), ("Settlement fund", p["fund"]),
+                 ("Status", status_line), ("Companies sued", p["defendants"])]
     facts_html = "\n".join(f"          <div class=\"ca-fact\"><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in facts if v)
     body = []
     for s in p["sections"]:
@@ -143,7 +162,8 @@ for p in pages:
         if s.get("list"):
             body.append("        <ul>" + "".join(f"<li>{e(x)}</li>" for x in s["list"]) + "</ul>")
     faq_html = "\n".join(f"        <details>\n          <summary>{e(f['q'])}</summary>\n          <p>{e(f['a'])}</p>\n        </details>" for f in p["faqs"])
-    related = [x for x in shown if x["industry"] == c["industry"] and x["name"] != c["name"]][:4]
+    own = {c["name"]} | set(p.get("also_cases", []))
+    related = [x for x in shown if x["industry"] == c["industry"] and x["name"] not in own][:4]
     rel_html = "\n".join(
         f'          <li><a href="/{page_by_case[x["name"]]["slug"]}">{e(x["name"])}</a></li>' if x["name"] in page_by_case
         else f'          <li><a href="/{HUB_SLUG}#{x["slug"]}">{e(x["name"])}</a></li>' for x in related)
@@ -165,7 +185,8 @@ for p in pages:
     for k, v in {"H1": e(p["h1"]), "EYEBROW": e(industries[c["industry"]]), "ANSWER": e(p["answer"]),
                  "UPDATED": fmt_date(p["updated"]), "BREADCRUMB": e(p["breadcrumb"]), "FACTS": facts_html,
                  "BODY": "\n".join(body), "FAQ": faq_html, "RELATED": rel_html, "SOURCES": src_html,
-                 "STATUS_CLASS": st, "SCHEMA": "\n".join(jsonld(s) for s in schema)}.items():
+                 "STATUS_CLASS": st, "SCHEMA": "\n".join(jsonld(s) for s in schema),
+                 **{k.upper(): e(p.get("text", {}).get(k, v)) for k, v in DEFAULT_TEXT.items()}}.items():
         out = out.replace("{{" + k + "}}", v)
     if "{{" in out:
         sys.exit(f"Unfilled placeholder in {p['slug']}: " + re.search(r"\{\{\w+\}\}", out).group(0))
