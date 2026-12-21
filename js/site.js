@@ -204,3 +204,17 @@
 
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', run) : run();
 })();
+
+/* Lead form fix (Dec 4, 2026): GHL's form_embed.js parks the form iframe off screen
+   until it loads, but an iframe with loading="lazy" that sits off screen never loads,
+   so the form never appears. Switch every GHL form iframe to load right away. */
+(function () {
+  function eagerForms() {
+    document.querySelectorAll('iframe[src*="/widget/form/"][loading="lazy"]').forEach(function (f) {
+      f.removeAttribute('loading');
+    });
+  }
+  eagerForms();
+  document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', eagerForms) : eagerForms();
+  window.addEventListener('load', eagerForms);
+})();

@@ -21,7 +21,7 @@
 /* ── GHL full-width fix ──────────────────────────────────── */ html, body { width: 100% !important; max-width: 100% !important; overflow-x: clip; margin: 0 !important; padding: 0 !important; }
 .c-section, .c-section > .inner, .c-row, .c-column, .c-column > .inner, .c-column > .vertical.inner, .c-custom-code, .custom-code-container, .hl_wrapper, .hl-page-creator, .hl-page-section, .hl-section-wrap, .hl-column, .hl-column-inner, [class*="hl-"], [class*="c-row"], [class*="c-col"] { max-width: 100% !important; width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; margin-left: 0 !important; margin-right: 0 !important; }
 .c-section, .c-column { padding: 0 !important; }
-/* ── Tokens ──────────────────────────────────────────────── */ :root { --ink: #0A1F44; /* near-black navy — headings */ --navy: #0A1628; /* dark band bg */ --blue: #1E6BFF; /* accent */ --blue-dim: #1550cc; --blue-soft: #EAF1FF; --subdued: #5B6B85; /* the "subdued" half of inline headings */ --body: #51607A; /* paragraph text */ --white: #FFFFFF; --surface: #F6F8FC; /* faint section tint */ --line: #E7ECF4; /* hairlines */ --green: #15924E; --green-bg: #E4F6EC; --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; --container: 1140px; --radius: 16px; }
+/* ── Tokens ──────────────────────────────────────────────── */ :root { --ink: #0A1F44; /* near-black navy — headings */ --navy: #0A1628; /* dark band bg */ --blue: #1E6BFF; /* accent */ --blue-dim: #1550cc; --blue-soft: #EAF1FF; --subdued: #5B6B85; /* the "subdued" half of inline headings */ --body: #51607A; /* paragraph text */ --white: #FFFFFF; --surface: #F6F8FC; /* faint section tint */ --line: #E7ECF4; /* hairlines */ --green: #0F7A3C; /* darkened Dec 16 for 4.5:1 text contrast (was #15924E) */ --green-bg: #E4F6EC; --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; --container: 1140px; --radius: 16px; }
 html { scroll-behavior: smooth; }
 body { font-family: var(--font); color: var(--body); background: var(--white); line-height: 1.6; -webkit-font-smoothing: antialiased; letter-spacing: -0.011em; font-feature-settings: 'cv05' 1, 'ss01' 1; }
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 2rem); }
@@ -164,7 +164,7 @@ nav.bws-nav .nav-logo img { width: auto; aspect-ratio: 320 / 90; }
 .steps { display: flex; flex-direction: column; gap: 1.5rem; }
 .step { display: flex; gap: 1.1rem; }
 .step-num { flex-shrink: 0; width: 36px; height: 36px; border-radius: 10px; background: var(--blue-soft); color: var(--blue); font-weight: 800; font-size: 1rem; display: flex; align-items: center; justify-content: center; }
-.step h4 { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin-bottom: 0.3rem; letter-spacing: -0.015em; }
+.step h3, .step h4 { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin-bottom: 0.3rem; letter-spacing: -0.015em; }
 .step p { font-size: 0.94rem; color: var(--body); line-height: 1.6; }
 .process-visual img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: 0 30px 60px -28px rgba(10,31,68,0.4); border: 1px solid var(--line); }
 /* ── Industries grid ─────────────────────────────────────── */ .ind-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
@@ -173,13 +173,13 @@ nav.bws-nav .nav-logo img { width: auto; aspect-ratio: 320 / 90; }
 .ind-tile:hover img { transform: scale(1.06); }
 .ind-tile::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,22,40,0.82) 0%, rgba(10,22,40,0.1) 55%, transparent 100%); }
 .ind-label { position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem 1.1rem; z-index: 1; }
-.ind-label h4 { color: #fff; font-size: 1rem; font-weight: 700; margin-bottom: 0.2rem; letter-spacing: -0.01em; }
+.ind-label h3, .ind-label h4 { color: #fff; font-size: 1rem; font-weight: 700; margin-bottom: 0.2rem; letter-spacing: -0.01em; }
 .ind-label p { color: rgba(255,255,255,0.78); font-size: 0.76rem; line-height: 1.4; }
 .ind-tile.cta { background: linear-gradient(160deg, var(--blue), #0d3aa0); border: none; display: flex; align-items: center; }
 .ind-tile.cta::after { display: none; }
 .ind-cta-in { padding: 1.2rem; position: relative; z-index: 1; }
 .ind-cta-in .eb { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 0.4rem; }
-.ind-cta-in h4 { color: #fff; font-size: 1.15rem; font-weight: 800; margin-bottom: 0.4rem; }
+.ind-cta-in h3, .ind-cta-in h4 { color: #fff; font-size: 1.15rem; font-weight: 800; margin-bottom: 0.4rem; }
 .ind-cta-in p { color: rgba(255,255,255,0.85); font-size: 0.8rem; line-height: 1.45; margin-bottom: 0.8rem; }
 .ind-cta-in a { color: #fff; font-weight: 700; font-size: 0.85rem; text-decoration: none; display: inline-flex; gap: 0.3rem; }
 /* ── Testimonials ────────────────────────────────────────── */ .t-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
@@ -219,7 +219,7 @@ nav.bws-nav .nav-logo img { width: auto; aspect-ratio: 320 / 90; }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 2.5rem; }
 .footer-brand img { height: 40px; filter: brightness(0) invert(1); margin-bottom: 1.1rem; }
 .footer-brand p { font-size: 0.9rem; line-height: 1.65; color: rgba(255,255,255,0.55); max-width: 36ch; }
-.footer-col h5 { color: #fff; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem; }
+.footer-col h3, .footer-col h5 { color: #fff; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem; }
 .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
 .footer-col a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 0.92rem; transition: color 0.15s; }
 .footer-col a:hover { color: #fff; }
@@ -373,3 +373,12 @@ body.tpl-home .bc-copy { padding: 1.5rem 1.7rem 1.7rem; flex: 1; }
    The big headline is a div styled exactly like the old H1. */
 h1.hero-pill { line-height: 1.6; letter-spacing: -0.011em; }
 .schedule-title { font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 700; color: var(--ink); line-height: 1.1; letter-spacing: -0.03em; text-align: center; margin: 0 auto 0.75rem; }
+
+/* Class action case pages: center the hero answer and give "Last updated" room above the buttons */
+.subhero .ca-answer { margin-left:auto; margin-right:auto; }
+.subhero .ca-updated { margin:1.1rem 0 1.8rem; }
+
+/* Accessibility (Dec 16, 2026): small blue labels on light backgrounds need 4.5:1 contrast. #1A5FE6 passes on white, --surface and --blue-soft. */
+.h-eyebrow, .chip-blue { color: #1A5FE6; }
+.final-cta .h-eyebrow { color: var(--blue-light, #7ea7ff); }
+.callout-sanctuary .h-eyebrow { color: #BFD6FF; }
