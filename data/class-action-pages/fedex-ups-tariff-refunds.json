@@ -1,0 +1,132 @@
+{
+  "draft": true,
+  "_draft_note": "DRAFT for Nick's review. Not linked from the hub until 'draft' is removed. Nick to confirm the 'How Big Wolf Solutions helps' section, the CTA and any fee wording before publishing (Tariff Recovery offer not yet defined).",
+  "case_name": "FedEx Tariffs (IEEPA)",
+  "also_cases": [
+    "UPS Tariffs (IEEPA)"
+  ],
+  "slug": "fedex-ups-tariff-refunds",
+  "breadcrumb": "FedEx and UPS Tariff Refunds",
+  "h1": "FedEx and UPS Tariff Refunds: How Your Business Gets IEEPA Duties Back",
+  "answer": "Businesses that paid IEEPA tariffs on imports may be owed a refund from U.S. Customs, which began paying them in 2026 after the Supreme Court struck the tariffs down. If FedEx or UPS was the importer of record, the carrier claims the refund and passes it on to you; otherwise you or your customs broker file with Customs. Class actions against both carriers are pending, and no settlement has been announced.",
+  "updated": "2026-12-02",
+  "status_text": "Customs refunds are being paid in phases. No class action settlement has been announced",
+  "facts": [
+    [
+      "Who may be owed money",
+      "US businesses that paid IEEPA tariffs on imported goods, including duties billed by FedEx or UPS as customs broker"
+    ],
+    [
+      "Tariffs covered",
+      "Tariffs imposed in 2025 under the International Emergency Economic Powers Act (IEEPA). Section 232, Section 301 and other tariffs are not refunded"
+    ],
+    [
+      "Where refunds come from",
+      "U.S. Customs and Border Protection, through its CAPE refund process (opened April 20, 2026)"
+    ],
+    [
+      "Status",
+      "{status}"
+    ],
+    [
+      "Companies involved",
+      "FedEx, UPS, U.S. Customs and Border Protection"
+    ]
+  ],
+  "text": {
+    "hero_cta": "Get a free tariff refund review",
+    "faq_heading": "About tariff refunds.",
+    "cta_eyebrow": "Free tariff refund review",
+    "cta_heading": "Find out what your business may be owed.",
+    "disclaimer": "Big Wolf Solutions is not a law firm or a licensed customs broker and does not provide legal or customs advice. This page is a summary for general reference and may change; guidance from U.S. Customs and Border Protection and each carrier's refund program controls. You can request refunds directly from Customs, FedEx or UPS at no cost."
+  },
+  "sections": [
+    {
+      "heading": "Why IEEPA tariffs are being refunded",
+      "paragraphs": [
+        "In 2025, tariffs on imports from many countries were imposed under the International Emergency Economic Powers Act. In February 2026 the Supreme Court ruled that the law does not give the President power to impose those tariffs, and the Court of International Trade ordered Customs to refund what was collected.",
+        "Customs opened a refund system called CAPE (Consolidated Administration and Processing of Entries) on April 20, 2026 and began paying refunds, with interest, in May 2026. Only the IEEPA portion is refunded. Duties owed under other tariff programs still apply, so some shipments get a partial refund."
+      ]
+    },
+    {
+      "heading": "How the refund reaches your business",
+      "paragraphs": [
+        "It depends on who was the importer of record (IOR) on each shipment. When FedEx or UPS cleared a parcel through its standard brokerage service, the carrier usually paid the duties to Customs itself and then billed you."
+      ],
+      "list": [
+        "FedEx was the importer of record: use the FedEx IEEPA Tariff Refund Portal to check eligibility and give FedEx the payment and tax details it needs to pay you.",
+        "UPS was the importer of record: UPS requests the refund from Customs for you. Its IEEPA Tariff Refund Lookup Tool shows which shipments qualify and their status. UPS applies refunds to open invoices on your account first and pays the rest by check or ACH.",
+        "Your business was the importer of record: you or your customs broker file a CAPE declaration in the Customs ACE Portal. FedEx and UPS can't file these for you unless they were your broker."
+      ]
+    },
+    {
+      "heading": "Refund phases",
+      "list": [
+        "Phase 1 (April 20, 2026): entries that hadn't liquidated yet, and entries liquidated within the last 80 days.",
+        "Phase 2 (June 29, 2026): entries flagged for reconciliation.",
+        "Phase 3 (October 6, 2026): entries that are finally liquidated, but only for importers that have a Court of International Trade order covering them."
+      ],
+      "paragraphs": [
+        "Customs is opening refunds in phases. Older entries are where refunds most often get missed, so if yours liquidated long ago, talk to a licensed customs broker or trade attorney about your options."
+      ]
+    },
+    {
+      "heading": "What about the FedEx and UPS class actions?",
+      "paragraphs": [
+        "Several proposed class actions have been filed against FedEx and UPS. They mostly involve people and businesses that paid duties and carrier brokerage or clearance fees on low-value parcels. Refunds from Customs cover the duties themselves, not the fees carriers added, and recovering those fees is a big part of what these lawsuits ask for.",
+        "No settlement has been announced, so there is nothing to file a claim for yet. We track these cases and will update this page if a settlement opens."
+      ]
+    },
+    {
+      "heading": "What records help",
+      "list": [
+        "FedEx or UPS invoices showing duties, taxes and brokerage fees",
+        "Tracking numbers or air waybill numbers for imported shipments",
+        "Entry summaries (CBP Form 7501) and your broker's entry reports, if you were the importer of record",
+        "Your ACE Portal access, if your business files with Customs directly"
+      ]
+    },
+    {
+      "heading": "How Big Wolf Solutions helps",
+      "paragraphs": [
+        "We review your import and shipping records, work out which refund path applies to each shipment, and help make sure refunds your business is owed don't go unclaimed. Your review is free."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "FedEx or UPS cleared my shipments. Do I need to do anything?",
+      "a": "Usually a little. FedEx asks customers to confirm eligibility and enter payment and tax details in its refund portal before it can pay. UPS requests refunds for shipments where it was the importer of record and lists them in its lookup tool, so check that the shipments and your payment details are right."
+    },
+    {
+      "q": "Are carrier brokerage fees refunded too?",
+      "a": "Not by Customs. Customs refunds cover the IEEPA duties and interest. Brokerage, clearance and duty-advancement fees that FedEx or UPS charged are what several of the pending class actions are trying to recover."
+    },
+    {
+      "q": "Is there a deadline to get my refund?",
+      "a": "Customs has not set a final cutoff for CAPE refund requests, but older entries are harder to recover once they are finally liquidated. Don't wait: the sooner your entries are reviewed, the more options you have."
+    },
+    {
+      "q": "Do Section 232 or Section 301 tariffs qualify?",
+      "a": "No. Only tariffs imposed under IEEPA are being refunded. If a shipment also carried Section 232, Section 301 or other duties, those still apply and the refund is partial."
+    },
+    {
+      "q": "Is Big Wolf Solutions a customs broker or a law firm?",
+      "a": "No. Big Wolf Solutions is not a licensed customs broker or a law firm and doesn't give legal or customs advice. You can always request refunds directly from Customs, FedEx or UPS at no cost."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FedEx: How can I get my IEEPA tariff refund?",
+      "url": "https://www.fedex.com/en-us/customer-support/faqs/fedex-account/billing/how-can-i-get-a-tariff-refund.html"
+    },
+    {
+      "title": "UPS: IEEPA tariff refund process",
+      "url": "https://www.ups.com/us/en/shipping/international-shipping/tariffs/tariff-refunds"
+    },
+    {
+      "title": "UPS: How to request IEEPA tariff refunds",
+      "url": "https://www.ups.com/us/en/supplychain/logistics-solutions/customs-brokerage/us-customs-tariff-refunds"
+    }
+  ]
+}
